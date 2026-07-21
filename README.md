@@ -97,7 +97,8 @@ BMI = Weight (kg) / Height² (m²)
 > Add a screenshot here.
 
 ```
-screenshots/home.png
+<img width="1551" height="1025" alt="home" src="https://github.com/user-attachments/assets/3fee648c-acf4-49d4-88e6-61bc68a22c05" />
+
 ```
 
 ---
@@ -107,7 +108,8 @@ screenshots/home.png
 > Add a screenshot here.
 
 ```
-screenshots/result.png
+<img width="1560" height="1017" alt="result" src="https://github.com/user-attachments/assets/e3b1d350-1ee7-4276-960d-201ebd23c91f" />
+
 ```
 
 ---
@@ -117,7 +119,8 @@ screenshots/result.png
 > Add a screenshot here.
 
 ```
-screenshots/graph.png
+<img width="1570" height="1020" alt="graph" src="https://github.com/user-attachments/assets/fdbc38ed-10a8-4cf3-8876-ef3188dbd428" />
+
 ```
 
 ---
