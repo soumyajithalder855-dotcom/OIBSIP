@@ -97,7 +97,8 @@ BMI = Weight (kg) / Height² (m²)
 > Add a screenshot here.
 
 ```
-<img width="1551" height="1025" alt="home" src="https://github.com/user-attachments/assets/3fee648c-acf4-49d4-88e6-61bc68a22c05" />
+<img width="1551" height="1025" alt="image" src="https://github.com/user-attachments/assets/e5b55f4b-972f-47b1-96b9-b43cca667eed" />
+
 
 ```
 
